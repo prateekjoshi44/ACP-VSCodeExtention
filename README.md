@@ -1,4 +1,4 @@
-# Kyu-re-MC
+# ACP Praduman Kya Cheda
 
 A VS Code extension that plays a sound whenever an error diagnostic appears in your code.
 
